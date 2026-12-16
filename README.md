@@ -1,30 +1,42 @@
 # Kelime Oyunu
 
-Bilgisayara karşı sesli oynanan kelime oyunu: son söylenen kelimenin son harfiyle başlayan, daha önce söylenmemiş yeni bir kelime söylenir. Süre 8 saniyedir.
+Bilgisayara karşı sesli oynanan, son harften kelime türetme oyunu.
 
-Demo: https://yunuskorkmaz.github.io/word-game/
+**Canlı demo:** https://yunuskorkmaz.github.io/word-game/
 
-Konuşma tanıma `webkitSpeechRecognition` ile yapılır; Chrome ve Edge gibi tarayıcılar ve mikrofon izni gerekir.
+## Özellikler
 
-## Kurulum
-
-```sh
-yarn
-HTTPS=true yarn start   # mikrofon izni yalnız https üzerinde istenir
-yarn test
-```
-
-react-scripts 4 kullanır; Node 17 ve üzerinde `NODE_OPTIONS=--openssl-legacy-provider` gerekir.
-
-## Ekran görüntüsü
-
-<!-- docs/screenshot.png ya da GIF ekleyin: ![Ekran görüntüsü](docs/screenshot.png) -->
-_Eklenecek._
+- Son kelimenin son harfiyle başlayan, söylenmemiş bir kelime söylenir
+- Süre 8 saniye
+- Türkçe konuşma tanıma ve seslendirme
+- Skor tablosu
 
 ## Teknolojiler
 
 React 17, TypeScript, Web Speech API, Create React App.
 
-## Lisans
+## Kurulum ve çalıştırma
 
-Bu repoda lisans dosyası yok.
+`webkitSpeechRecognition` destekleyen bir tarayıcı (Chrome, Edge) ve mikrofon izni gerekir.
+
+```sh
+yarn
+HTTPS=true yarn start   # mikrofon izni yalnız https üzerinde istenir
+```
+
+react-scripts 4 kullanır; Node 17 ve üzerinde `NODE_OPTIONS=--openssl-legacy-provider` gerekir.
+
+## Test
+
+```sh
+yarn test
+```
+
+## Ekran görüntüsü
+
+<!-- ![Ekran görüntüsü](docs/screenshot.png) -->
+_Eklenecek._
+
+## Durum ve lisans
+
+Eski kişisel proje. Lisans dosyası yok.
